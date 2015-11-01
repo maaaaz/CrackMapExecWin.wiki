@@ -26,4 +26,4 @@ Take a look at the [following link](http://stackoverflow.com/questions/21858567/
 `pyinstaller --clean --onefile crackmapexecwin.py`
 
 ##4. Profit
-Find the working around 6MB executable in the created `dist` folder
+Find the around-6MB executable in the created `dist` folder
