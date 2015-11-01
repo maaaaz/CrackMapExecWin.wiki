@@ -7,7 +7,7 @@
 * pyinstaller with `pip install pyinstaller`
 
 ##2. Monkey-Patch the original code (optional) or use the provided `crackmapexecwin.py` file
-If you want to compile the original crackmapexec.py code:
+If you want to compile the original crackmapexec.py code:  
 1. Remove references to Unix stuff like `os.geteuid()`, that don't make sense on Windows
 2. Patch the code section related to term colors 
 from 
