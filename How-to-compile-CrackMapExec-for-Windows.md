@@ -6,7 +6,7 @@
 * [VCForPython27.msi](http://www.microsoft.com/en-us/download/details.aspx?id=44266) to be able to compile the `pyinstaller` core module
 * pyinstaller with `pip install pyinstaller`
 
-##2. Monkey-Patch the original code (optional) or use the provided `crackmapexecwin.py` file
+##2. Monkey-Patch the original code (optional) or use the provided `crackmapexecwin.py` file in the `_src` folder
 If you want to compile the original crackmapexec.py code:  
 1. Remove references to Unix stuff like `os.geteuid()`, that don't make sense on Windows
 2. Patch the code section related to term colors 
