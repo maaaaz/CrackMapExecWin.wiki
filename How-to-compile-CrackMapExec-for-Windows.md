@@ -23,7 +23,7 @@ colorama.init()
 Take a look at the [following link](http://stackoverflow.com/questions/21858567/why-termcolor-doesnt-work-in-python) for more information on that topic.
 
 ##3. Compile
-`pyinstaller --clean --onefile crackmapexec.py`
+`pyinstaller --clean --onefile crackmapexecwin.py`
 
 ##4. Profit
 Find the working around 6MB executable in the created `dist` folder
