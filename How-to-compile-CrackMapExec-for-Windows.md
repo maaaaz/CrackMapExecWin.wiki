@@ -20,7 +20,8 @@ from termcolor import cprint, colored
 import colorama
 colorama.init()
 ```
-Take a look at the [following link](http://stackoverflow.com/questions/21858567/why-termcolor-doesnt-work-in-python) for more information on that topic.  
+Take a look at the [following link](http://stackoverflow.com/questions/21858567/why-termcolor-doesnt-work-in-python) for more information on that topic. 
+ 
 3. Remove illegal chars in created filenames
 
 ##3. Compile
