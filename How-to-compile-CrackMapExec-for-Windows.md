@@ -21,7 +21,7 @@ import colorama
 colorama.init()
 ```
 Take a look at the [following link](http://stackoverflow.com/questions/21858567/why-termcolor-doesnt-work-in-python) for more information on that topic.  
-3. Remove illegal chars in created filenames
+3. Remove illegal chars in created/accessed filenames
 
 ##3. Compile
 `pyinstaller --clean --onefile crackmapexec.py`
