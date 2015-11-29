@@ -6,8 +6,8 @@
 * [VCForPython27.msi](http://www.microsoft.com/en-us/download/details.aspx?id=44266) to be able to compile the `pyinstaller` core module
 * pyinstaller with `pip install pyinstaller`
 
-##2. Monkey-Patch the original code (optional) or use the provided `crackmapexecwin.py` file in the `_src` folder
-If you want to compile the original crackmapexec.py code:  
+##2. Monkey-Patch the original code (optional)
+General rules:  
 1. Remove references to Unix stuff like `os.geteuid()`, that don't make sense on Windows
 2. Patch the code section related to term colors 
 from 
@@ -23,7 +23,7 @@ colorama.init()
 Take a look at the [following link](http://stackoverflow.com/questions/21858567/why-termcolor-doesnt-work-in-python) for more information on that topic.
 
 ##3. Compile
-`pyinstaller --clean --onefile crackmapexecwin.py`
+`pyinstaller --clean --onefile crackmapexec.py`
 
 ##4. Profit
 Find the around-6MB executable in the created `dist` folder
