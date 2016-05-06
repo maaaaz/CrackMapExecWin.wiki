@@ -7,7 +7,7 @@
 
 ##2. Monkey-Patch the original code
 General rules to ensure Windows compatibility:  
-1. Remove references to Unix stuff like `os.geteuid()`, that don't make sense on Windows
+1. Remove references to Unix stuff like `os.geteuid()`, that don't make sense on Windows  
 2. Patch the code section related to term colors 
 from 
 ```
