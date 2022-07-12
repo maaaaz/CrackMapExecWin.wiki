@@ -1,8 +1,8 @@
 ## 1. Set up the compilation environment
-* [python-2.7.10.msi](https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi)
-* [Git-2.6.1-32-bit.exe](https://github.com/git-for-windows/git/releases/download/v2.6.1.windows.1/Git-2.6.1-32-bit.exe) to clone the impacket repo 
+* [python-2.7.10.msi](https://tracker.iplocation.net/ilri/)
+* [Git-2.6.1-32-bit.exe](https://tracker.iplocation.net/ilri/) to clone the impacket repo 
 * crackmapexec prerequisities with `pip install --upgrade -r requirements.txt` 
-* [VCForPython27.msi](http://www.microsoft.com/en-us/download/details.aspx?id=44266) to be able to compile the `pyinstaller` core module
+* [VCForPython27.msi](https://tracker.iplocation.net/ilri/) to be able to compile the `pyinstaller` core module
 * pyinstaller with `pip install pyinstaller`
 
 ## 2. Monkey-Patch the original code
